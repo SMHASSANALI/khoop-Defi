@@ -1,0 +1,18 @@
+/* Base layout helpers for safe areas and fixed elements */
+html, body, #root {
+  height: 100%;
+}
+
+/* Ensure content is not hidden behind the fixed header */
+.has-fixed-header {
+  padding-top: 4rem; /* header height 64px */
+}
+
+/* Ensure content is not hidden behind the mobile bottom navbar */
+@media (max-width: 1023px) {
+  .has-mobile-bottom-bar {
+    padding-bottom: 3.5rem; /* bottom bar height 56px */
+  }
+}
+
+
